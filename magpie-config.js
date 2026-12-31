@@ -2,6 +2,6 @@
 window.MAGPIE_CLOUD = {
   url: 'https://tbffdnpplqulapfwabmf.supabase.co',
   key: `
-PASTE-KEY-HERE
+sb_publishable_3kNHv5ENpJc4cm4cCGv97Q_bf_lm1JP
 `.trim()
 };
