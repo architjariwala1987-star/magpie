@@ -1,0 +1,591 @@
+{
+ "channels": [
+  {
+   "handle": "natgeokids",
+   "ok": true,
+   "name": "Nat Geo Kids",
+   "kept": 184
+  },
+  {
+   "handle": "pbskids",
+   "ok": true,
+   "name": "PBS KIDS",
+   "kept": 176
+  },
+  {
+   "handle": "SesameStreet",
+   "ok": true,
+   "name": "Sesame Street",
+   "kept": 212
+  },
+  {
+   "handle": "BlueyOfficialChannel",
+   "ok": true,
+   "name": "Bluey - Official Channel",
+   "kept": 184
+  },
+  {
+   "handle": "Octonauts",
+   "ok": true,
+   "name": "Octonauts",
+   "kept": 205
+  },
+  {
+   "handle": "HeyDuggeeOfficial",
+   "ok": true,
+   "name": "Hey Duggee Official",
+   "kept": 197
+  },
+  {
+   "handle": "cbeebies",
+   "ok": true,
+   "name": "CBeebies",
+   "kept": 160
+  },
+  {
+   "handle": "Numberblocks",
+   "ok": true,
+   "name": "Numberblocks",
+   "kept": 194
+  },
+  {
+   "handle": "officialalphablocks",
+   "ok": true,
+   "name": "Alphablocks",
+   "kept": 115
+  },
+  {
+   "handle": "storylineonline",
+   "ok": true,
+   "name": "StorylineOnline",
+   "kept": 104
+  },
+  {
+   "handle": "BrightlyStorytime",
+   "ok": true,
+   "name": "Brightly Storytime",
+   "kept": 175
+  },
+  {
+   "handle": "SciShowKids",
+   "ok": true,
+   "name": "SciShow Kids",
+   "kept": 186
+  },
+  {
+   "handle": "crashcoursekids",
+   "ok": true,
+   "name": "Crash Course Kids",
+   "kept": 108
+  },
+  {
+   "handle": "FreeSchool",
+   "ok": true,
+   "name": "Free School",
+   "kept": 170
+  },
+  {
+   "handle": "homeschoolpop",
+   "ok": true,
+   "name": "Homeschool Pop",
+   "kept": 203
+  },
+  {
+   "handle": "khanacademykids",
+   "ok": true,
+   "name": "Khan Academy Kids",
+   "kept": 90
+  },
+  {
+   "handle": "TEDEd",
+   "ok": true,
+   "name": "TED-Ed",
+   "kept": 175
+  },
+  {
+   "handle": "MarkRober",
+   "ok": true,
+   "name": "Mark Rober",
+   "kept": 108
+  },
+  {
+   "handle": "kurzgesagt",
+   "ok": true,
+   "name": "Kurzgesagt – In a Nutshell",
+   "kept": 191
+  },
+  {
+   "handle": "NASA",
+   "ok": true,
+   "name": "NASA",
+   "kept": 212
+  },
+  {
+   "handle": "OperationOuch",
+   "ok": true,
+   "name": "Operation Ouch",
+   "kept": 92
+  },
+  {
+   "handle": "ArtforKidsHub",
+   "ok": true,
+   "name": "Art for Kids Hub",
+   "kept": 187
+  },
+  {
+   "handle": "CosmicKidsYoga",
+   "ok": true,
+   "name": "Cosmic Kids Yoga",
+   "kept": 220
+  },
+  {
+   "handle": "GoNoodle",
+   "ok": true,
+   "name": "GoNoodle | Get Moving",
+   "kept": 186
+  },
+  {
+   "handle": "SuperSimpleSongs",
+   "ok": true,
+   "name": "Super Simple Songs - Kids Songs",
+   "kept": 183
+  },
+  {
+   "handle": "JackHartmann",
+   "ok": true,
+   "name": "Jack Hartmann Kids Music Channel",
+   "kept": 199
+  },
+  {
+   "handle": "Blippi",
+   "ok": true,
+   "name": "Blippi - Educational Videos for Kids",
+   "kept": 188
+  },
+  {
+   "handle": "msrachel",
+   "ok": true,
+   "name": "Ms Rachel - Toddler Learning Videos",
+   "kept": 106
+  },
+  {
+   "handle": "ClassDojo",
+   "ok": true,
+   "name": "ClassDojo",
+   "kept": 152
+  },
+  {
+   "handle": "Numberphile",
+   "ok": true,
+   "name": "Numberphile",
+   "kept": 204
+  },
+  {
+   "handle": "MinuteEarth",
+   "ok": true,
+   "name": "MinuteEarth",
+   "kept": 189
+  },
+  {
+   "handle": "TheDadLab",
+   "ok": true,
+   "name": "TheDadLab",
+   "kept": 165
+  },
+  {
+   "handle": "abckids",
+   "ok": true,
+   "name": "ABC Kids",
+   "kept": 130
+  },
+  {
+   "handle": "BBCEarth",
+   "ok": true,
+   "name": "BBC Earth",
+   "kept": 132
+  },
+  {
+   "handle": "khanacademy",
+   "ok": true,
+   "name": "Khan Academy",
+   "kept": 120
+  },
+  {
+   "handle": "NetflixJr",
+   "ok": true,
+   "name": "Netflix Jr.",
+   "kept": 196
+  },
+  {
+   "handle": "MontereyBayAquarium",
+   "ok": true,
+   "name": "Monterey Bay Aquarium",
+   "kept": 133
+  },
+  {
+   "handle": "sandiegozoo",
+   "ok": true,
+   "name": "San Diego Zoo",
+   "kept": 130
+  },
+  {
+   "handle": "NASAJPL",
+   "ok": true,
+   "name": "NASA Jet Propulsion Laboratory",
+   "kept": 193
+  },
+  {
+   "handle": "SciShow",
+   "ok": true,
+   "name": "SciShow",
+   "kept": 80
+  },
+  {
+   "handle": "cbbc",
+   "ok": true,
+   "name": "CBBC",
+   "kept": 133
+  },
+  {
+   "handle": "TVOkids",
+   "ok": true,
+   "name": "TVOkids",
+   "kept": 12
+  },
+  {
+   "handle": "ScratchGarden",
+   "ok": true,
+   "name": "Scratch Garden",
+   "kept": 174
+  },
+  {
+   "handle": "mathantics",
+   "ok": true,
+   "name": "mathantics",
+   "kept": 105
+  },
+  {
+   "handle": "KidsLearningTube",
+   "ok": false,
+   "why": "not found"
+  },
+  {
+   "handle": "RockNLearn",
+   "ok": true,
+   "name": "Rock 'N Learn",
+   "kept": 186
+  },
+  {
+   "handle": "DannyGo",
+   "ok": true,
+   "name": "Danny Go!",
+   "kept": 103
+  },
+  {
+   "handle": "StoryBots",
+   "ok": false,
+   "why": "not found"
+  },
+  {
+   "handle": "LearnBright",
+   "ok": true,
+   "name": "Learn Bright",
+   "kept": 191
+  },
+  {
+   "handle": "BouncePatrol",
+   "ok": true,
+   "name": "Bounce Patrol - Kids Songs",
+   "kept": 162
+  },
+  {
+   "handle": "Lingokids",
+   "ok": true,
+   "name": "Lingokids Official Channel",
+   "kept": 181
+  },
+  {
+   "handle": "KidTimeStoryTime",
+   "ok": true,
+   "name": "KidTimeStoryTime",
+   "kept": 181
+  },
+  {
+   "handle": "MysteryScience",
+   "ok": false,
+   "why": "not found"
+  },
+  {
+   "handle": "DrawSoCute",
+   "ok": true,
+   "name": "Draw So Cute",
+   "kept": 180
+  },
+  {
+   "handle": "SmileandLearnEnglish",
+   "ok": true,
+   "name": "Smile and Learn - English",
+   "kept": 210
+  },
+  {
+   "handle": "HappyLearningEnglish",
+   "ok": false,
+   "why": "name Learn English "
+  },
+  {
+   "handle": "SteveSpanglerScience",
+   "ok": false,
+   "why": "not found"
+  },
+  {
+   "handle": "CuriousGeorgeOfficial",
+   "ok": false,
+   "why": "not found"
+  },
+  {
+   "handle": "BBCTeach",
+   "ok": false,
+   "why": "name BBC Bitesize for Teachers"
+  },
+  {
+   "handle": "codeorg",
+   "ok": false,
+   "why": "name CodeAI"
+  },
+  {
+   "handle": "PeepandtheBigWideWorld",
+   "ok": false,
+   "why": "not found"
+  }
+ ],
+ "books": [
+  {
+   "title": "Alice's Adventures in Wonderland",
+   "audio": 12,
+   "text": true
+  },
+  {
+   "title": "The Wonderful Wizard of Oz",
+   "audio": 25,
+   "text": true
+  },
+  {
+   "title": "The Jungle Book",
+   "audio": 21,
+   "text": true
+  },
+  {
+   "title": "The Wind in the Willows",
+   "audio": 12,
+   "text": true
+  },
+  {
+   "title": "The Secret Garden",
+   "audio": 28,
+   "text": true
+  },
+  {
+   "title": "Black Beauty",
+   "audio": 49,
+   "text": true
+  },
+  {
+   "title": "The Velveteen Rabbit",
+   "audio": 1,
+   "text": true
+  },
+  {
+   "title": "The Tale of Peter Rabbit",
+   "audio": 18,
+   "text": true
+  },
+  {
+   "title": "Heidi",
+   "audio": 23,
+   "text": true
+  },
+  {
+   "title": "The Adventures of Pinocchio",
+   "audio": 36,
+   "text": true
+  },
+  {
+   "title": "Aesop's Fables",
+   "audio": 26,
+   "text": false
+  },
+  {
+   "title": "The Railway Children",
+   "audio": 14,
+   "text": true
+  },
+  {
+   "title": "The Princess and the Goblin",
+   "audio": 32,
+   "text": true
+  },
+  {
+   "title": "Anne of Green Gables",
+   "audio": 38,
+   "text": true
+  },
+  {
+   "title": "Pollyanna",
+   "audio": 32,
+   "text": true
+  },
+  {
+   "title": "Andersen's Fairy Tales",
+   "audio": 19,
+   "text": true
+  },
+  {
+   "title": "The Tale of Benjamin Bunny",
+   "audio": 0,
+   "text": true
+  },
+  {
+   "title": "The Happy Prince and Other Tales",
+   "audio": 5,
+   "text": true
+  }
+ ],
+ "films": [
+  {
+   "title": "Gulliver's Travels (1939)",
+   "n": 1
+  },
+  {
+   "title": "Hoppity Goes to Town (1941)",
+   "n": 1
+  },
+  {
+   "title": "Jack and the Beanstalk (1952)",
+   "n": 1
+  },
+  {
+   "title": "The Little Princess (1939)",
+   "n": 1
+  },
+  {
+   "title": "Jungle Book (1942)",
+   "n": 1
+  },
+  {
+   "title": "The Kid (1921, Charlie Chaplin)",
+   "n": 1
+  },
+  {
+   "title": "The Gold Rush (1925, Charlie Chaplin)",
+   "n": 1
+  },
+  {
+   "title": "Sherlock Jr. (1924, Buster Keaton)",
+   "n": 1
+  },
+  {
+   "title": "Safety Last! (1923, Harold Lloyd)",
+   "n": 1
+  },
+  {
+   "title": "Peter Pan (1924, silent)",
+   "n": 1
+  },
+  {
+   "title": "Alice in Wonderland (1915, silent)",
+   "n": 1
+  },
+  {
+   "title": "The Thief of Bagdad (1924)",
+   "n": 1
+  },
+  {
+   "title": "Africa Screams (1949)",
+   "n": 1
+  },
+  {
+   "title": "Rudolph the Red-Nosed Reindeer (1948)",
+   "n": 1
+  },
+  {
+   "title": "Big Buck Bunny",
+   "n": 1
+  },
+  {
+   "title": "Steamboat Willie (1928)",
+   "n": 1
+  },
+  {
+   "title": "Plane Crazy (1928)",
+   "n": 1
+  },
+  {
+   "title": "The Gallopin' Gaucho (1928)",
+   "n": 1
+  },
+  {
+   "title": "Raggedy Ann and Raggedy Andy (1941)",
+   "n": 0
+  },
+  {
+   "title": "Christmas Comes But Once a Year (1936)",
+   "n": 1
+  },
+  {
+   "title": "Somewhere in Dreamland (1936)",
+   "n": 1
+  },
+  {
+   "title": "Educated Fish (1937)",
+   "n": 1
+  },
+  {
+   "title": "Hunky and Spunky (1938)",
+   "n": 1
+  },
+  {
+   "title": "Small Fry (1939)",
+   "n": 1
+  },
+  {
+   "title": "The Brave Tin Soldier (1934)",
+   "n": 1
+  },
+  {
+   "title": "Puss in Boots (1934)",
+   "n": 1
+  },
+  {
+   "title": "Jack and the Beanstalk (1933 cartoon)",
+   "n": 1
+  },
+  {
+   "title": "Humpty Dumpty (1935)",
+   "n": 1
+  },
+  {
+   "title": "Tom Thumb (1936)",
+   "n": 0
+  },
+  {
+   "title": "Dick Whittington's Cat (1936)",
+   "n": 0
+  },
+  {
+   "title": "Popeye: Aladdin and His Wonderful Lamp (1939)",
+   "n": 1
+  },
+  {
+   "title": "A Corny Concerto (1943)",
+   "n": 1
+  },
+  {
+   "title": "The Enchanted Square (1947)",
+   "n": 1
+  },
+  {
+   "title": "The Little Red Hen",
+   "n": 1
+  }
+ ]
+}
